@@ -18,4 +18,4 @@ CMOS is a chip that manages the boot up process. It brings the hardware online a
 
 5. What is the CMOS battery?
 
-The CMOS battery is a replaceable, rechargeable battery. It is typically a lithium coin-style battery. It provides a small amount of power to the CMOS so that it can keep track of the date and time, since that information is 
+The CMOS battery is a replaceable, rechargeable battery. It is typically a lithium coin-style battery. It provides a small amount of power to the CMOS so that it can keep track of the date and time, since that information is required for the boot process and installed programs to run correctly. 
