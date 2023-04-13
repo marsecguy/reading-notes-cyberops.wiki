@@ -19,4 +19,4 @@
 9. Does the WRT54GL model still get updates from Linksys?
 * Yes
 
-Source:[ ](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
+Source: (https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
