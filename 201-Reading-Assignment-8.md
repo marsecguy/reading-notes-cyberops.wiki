@@ -6,4 +6,4 @@ The registry configurations come with preset setting that are already optimized 
 
 Some registry settings, like the accessibility example, are specific to the user while others are applied universally to all users. As previously mentioned, most users will never need to adjust these settings without using an associated GUI that is easy to find. However, there may be times when an administrator or user may need to adjust a less frequently accessed configuration. This is referred to as a "registry hack" and guides on how to make those changes can be found through internet searches. 
 
-Source:[How-To Geek](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
+Source: [How-To Geek](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
