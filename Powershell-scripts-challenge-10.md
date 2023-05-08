@@ -32,3 +32,5 @@ Get-Process notepad | Foreach-Object { $_.CloseMainWindow() | Out-Null }
 ## Kill a process by its Process Identification Number. Choose a process whose termination won’t destabilize the system, such as Google Chrome or MS Edge.$chromeProcesses = Get-Process chrome
 $chromePid = $chromeProcesses.Id | Out-GridView -Title "Select Google Chrome Process to Kill" 
 Stop-Process -Id $chromePid -Force
+
+Resource credit: ChatGPT was utilized to help research the proper syntax for these commands. 
