@@ -42,3 +42,7 @@ Source: [Michael Buckbee](https://www.varonis.com/blog/port-scanning-techniques)
  Ping - Ping is a method of sending a signal to a port to see if it responds, letting you know it is possible to establish a connection with it if all requirements for the connection are met. 
 
 Source: [Professor Messer](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
+
+Things I'd like to learn more about:
+
+- The Cyber Kill Chain
