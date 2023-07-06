@@ -10,3 +10,5 @@ Customers are diverse. To provide the best experience for all customers (and, th
 
 **1. Give an example of how a diverse company can serve a diverse user base or vise-versa.**
 A large and growing segment of the tech industry is gaming. It used to be that "heroes" in games were pretty much exclusively white and male. Many game developers have now incorporated systems to allow players to choose things like gender, skin tone, hair styles and other features that better reflect their own identities. This has led to explosive growth among female and minority demographics. More people buying the games means more money for studios to produce more games with greater appeal for the people who want to play them. More profit for the company/more games that people enjoy = win/win. 
+
+Sources:[NPR](https://www.npr.org/sections/money/2014/10/21/357629765/when-women-stopped-coding), [USA Today](https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/)
