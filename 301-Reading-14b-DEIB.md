@@ -1,5 +1,9 @@
 **1. What occurred during the same time as the beginning of the decline of women in computer science?**
+The rise in popularity of home personal computers, which were marketed to men.
+
 **2. Why does it matter that males had been playing on computers growing up?**
+It gave them a knowledge advantage regarding how computers functioned, programing and other aspects. 
+
 **3. When are diversity efforts most successful?**
 In my opinion, diversity efforts are most successful when they undercut the basic, underlying assumptions and stereotypes that create a lack of understanding and visibility. Instead, too many efforts focus on diversity for its own sake and end up missing the boat. Instead of trying to simply recruit harder in underrepresented communities and lowering the standards for them to get in, we should be looking at the factors for why those groups are not better represented. For an example from my past experience as an over-the-road trucker, there was a lot of talk about how we needed to get more women into truck driving. When I would ask "why?", I would just get dumbfounded looks. The idea that women should make up an equal percentage of the driving force as the general population seemed to them to be a self-evident concept. This led them to doing the same things they did to recruit men, just targeting women. Companies weren't turning away women applicants. With the huge shortage of drivers nationwide, they couldn't afford to. Far fewer women were applying. 
 
