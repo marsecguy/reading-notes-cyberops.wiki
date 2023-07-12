@@ -6,10 +6,9 @@
 - Accessibility: Build in system redundancy for power supply and communications to prevent downtime. Have a user-friendly GUI that works in multiple languages. 
 
 2. Name three best practices that support the CIA triad.
-- Remember that every decision must start with looking at risk.
-- Determine the value of your assets to prioritize strategies.
-- Evaluate and identify cost-effective solutions to reduce risk to an acceptable level.
-- Keep in mind that safeguards are proactive and countermeasures are reactive.
+- Principle of least privilege
+- Need-to-know
+- Mandatory vacations
 
 3. What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?
 - Assessment: determining what assets you have, what they are worth and the threats and vulnerabilities they each have.
