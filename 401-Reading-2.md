@@ -1,3 +1,5 @@
+## AWS Abstraction
+
 1. Explain the levels of abstraction in AWS to someone without a technical background.
 
    - There are various aspects to how computers work known as levels of abstraction. In essence, these deal with how close or far the element of computer science you are dealing with are from the "bare metal" computer hardware. Each level of abstraction has its own requirements for resources and maintenance. The various cloud services offered by AWS allow consumers to choose which requirements they want to be responsible for themselves, or which ones they want AWS to handle, based on the customer's needs. What the customer desires to do will, in part, determine what level is needed, while cost vs. convenience will largely drive the remaining part of the decision. 
