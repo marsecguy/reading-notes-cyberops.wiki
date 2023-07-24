@@ -1,4 +1,4 @@
-##Security Automation and Orchestration (SOAR)
+## Security Automation and Orchestration (SOAR)
 
 1. How would a security team benefit from implementing a SOAR solution?
    - SOAR can greatly increase efficiency for the cybersecurity team by more quickly detecting, isolating, mitigating and beginning to recover from a cyber attack. This can result in an attack having no significant impact when it otherwise would, or greatly reducing the impact compared to what human-only detection and intervention would. It can also save significant money by not only reducing the impact, but speeding recovery to minimize downtime. 
