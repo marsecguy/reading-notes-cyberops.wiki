@@ -1,4 +1,4 @@
-##Virtual Private Cloud (VPC)
+## Virtual Private Cloud (VPC)
 
 1. What are some of the key features of the VPC model?
    - Agility
